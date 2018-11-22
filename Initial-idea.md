@@ -1,0 +1,3 @@
+The initial idea for my project is to design and develop an iOS application that tracks the expiry dates of the food items in a user's fridge, notifying and prompting them to use them before they expire.
+
+The immediate impact of this application is to help people save money on food items that would otherwise be wasted due to forgetfulness and the inconvenience of an over-full fridge. The long term aim is to also encourage and enable people to reduce food wastage thus reduce their personal carbon and water footprint. 
